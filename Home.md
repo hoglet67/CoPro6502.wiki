@@ -2,9 +2,11 @@ Welcome to the CoPro6502 wiki!
 
 A family of designs for the Matchbox Co Pro for the BBC Micro.
 
-For more details on the designs, see: http://stardot.org.uk/forums/viewtopic.php?t=8852&f=44
+For more details on the designs, see:
+http://stardot.org.uk/forums/viewtopic.php?t=8852&f=44
 
-For Jason's LX9 Hardware, see: http://stardot.org.uk/forums/viewtopic.php?t=8932&f=8
+For Jason's LX9 Hardware, see:
+http://stardot.org.uk/forums/viewtopic.php?t=8932&f=8
 
 ## Branches
 * master - this branch uses the Ed/Rich's original Tube code (with a few fixes). This relies on a SR-latch to implement the FIFO flag logic that spans the two clock domains. Some FPGAs (e.g. Spartan 6) do not have a native implementation of an SR-latch.
@@ -13,7 +15,8 @@ For Jason's LX9 Hardware, see: http://stardot.org.uk/forums/viewtopic.php?t=8932
 
 **If building any of the Co Pro design, you should use the synctube branch.**
 
-The intention is to merge the synctube branch back to master once sufficient feedback has been received from users, see: http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
+The intention is to merge the synctube branch back to master once sufficient feedback has been received from users, see:
+http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
 ## Latest firmware
 
