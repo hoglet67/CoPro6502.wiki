@@ -1,24 +1,27 @@
 Welcome to the CoPro6502 wiki!
 
+A family of designs for the Matchbox Co Pro for the BBC Micro.
+
+For more details on the designs, see: http://stardot.org.uk/forums/viewtopic.php?t=8852&f=44
+
+For Jason's LX9 Hardware, see: http://stardot.org.uk/forums/viewtopic.php?t=8932&f=8
 
 ## Branches
 * master - this branch uses the Ed/Rich's original Tube code (with a few fixes). This relies on a SR-latch to implement the FIFO flag logic that spans the two clock domains. Some FPGAs (e.g. Spartan 6) do not have a native implementation of an SR-latch.
 * **synctube - this branch uses replaces the FIFO flag logic with a more FPGA friendly synchronous design that only uses D-type registers.**
 * tubeclken - this branch is parking some experimental code, it's pretty much obsolete now.
 
-**If building any of the Co Pro design, you should use the synctube branch. **
+**If building any of the Co Pro design, you should use the synctube branch.**
 
-This will be merged back to master once sufficient feedback has been received from users:
-http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
+The intention is to merge the synctube branch back to master once sufficient feedback has been received from users, see: http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
 ## Latest firmware
 
 The latest firmware (built from the synctube branch) is:
 LX9CoProCombined_20150328_1656_dmb.mcs
 
-A binary of the latest Xilinx firmware can be found here:
+A binary build of the latest Xilinx firmware can be found here:
 http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=8852&start=720#p108505
-
 
 ## DIP Switch Settings
 
