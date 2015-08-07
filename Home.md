@@ -13,7 +13,7 @@ http://stardot.org.uk/forums/viewtopic.php?t=8932&f=8
 ## Branches
 * master - this branch uses the Ed/Rich's original Tube code (with a few fixes). This relies on a SR-latch to implement the FIFO flag logic that spans the two clock domains. Some FPGAs (e.g. Spartan 6) do not have a native implementation of an SR-latch.
 * **synctube - this branch uses replaces the FIFO flag logic with a more FPGA friendly synchronous design that only uses D-type registers.**
-* tubeclken - this branch is parking some experimental code, it's pretty much obsolete now.
+* tubeclken - this branch is parking some experimental code that is now obsolete.
 
 **If building any of the Co Pro design, you should use the synctube branch.**
 
