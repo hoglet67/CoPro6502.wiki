@@ -3,9 +3,11 @@ Welcome to the CoPro6502 wiki!
 A family of designs for the Matchbox Co Pro for the BBC Micro.
 
 For more details on the designs, see:
+
 http://stardot.org.uk/forums/viewtopic.php?t=8852&f=44
 
 For Jason's LX9 Hardware, see:
+
 http://stardot.org.uk/forums/viewtopic.php?t=8932&f=8
 
 ## Branches
@@ -16,11 +18,12 @@ http://stardot.org.uk/forums/viewtopic.php?t=8932&f=8
 **If building any of the Co Pro design, you should use the synctube branch.**
 
 The intention is to merge the synctube branch back to master once sufficient feedback has been received from users, see:
+
 http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
-## Latest firmware
+## Latest Xilinx firmware
 
-The latest firmware (built from the synctube branch) is:
+The latest Xilinx firmware (built from the synctube branch) is:
 LX9CoProCombined_20150328_1656_dmb.mcs
 
 A binary build of the latest Xilinx firmware can be found here:
