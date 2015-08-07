@@ -2,11 +2,11 @@ Welcome to the CoPro6502 wiki!
 
 
 ## Branches
-- master - this branch uses the Ed/Rich's original Tube code (with a few fixes). This relies on a SR-latch to implement  the FIFO flag logic that spans the two clock domains.
-- synctube - this branch uses replaces the FIFO flag logic with a more FPGA friendly synchronous design that only uses D-type registers. <<<<<< THIS IS THE CURRENTLY ACTIVE BRANCH
-- tubeclken - this branch is parking some experimental code, it's pretty much obsolete now.
+* master - this branch uses the Ed/Rich's original Tube code (with a few fixes). This relies on a SR-latch to implement the FIFO flag logic that spans the two clock domains. Some FPGAs (e.g. Spartan 6) do not have a native implementation of an SR-latch.
+* **synctube - this branch uses replaces the FIFO flag logic with a more FPGA friendly synchronous design that only uses D-type registers.**
+* tubeclken - this branch is parking some experimental code, it's pretty much obsolete now.
 
-If building any of the Co Pro design, you should use the synctube branch. 
+**If building any of the Co Pro design, you should use the synctube branch. **
 
 This will be merged back to master once sufficient feedback has been received from users:
 http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
