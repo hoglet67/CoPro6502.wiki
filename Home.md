@@ -1,0 +1,50 @@
+Welcome to the CoPro6502 wiki!
+
+## Branches
+- master - this branch uses the Ed/Rich's original Tube code (with a few fixes). This relies on a SR-latch to implement  the FIFO flag logic that spans the two clock domains.
+- synctube - this branch uses replaces the FIFO flag logic with a more FPGA friendly synchronous design that only uses D-type registers. <<<<<< THIS IS THE CURRENTLY ACTIVE BRANCH
+- tubeclken - this branch is parking some experimental code, it's pretty much obsolete now.
+
+If building any of the Co Pro design, you should use the synctube branch. 
+
+This will be merged back to master once sufficient feedback has been received from users:
+http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
+
+## Latest firmware
+
+The latest firmware (built from the synctube branch) is:
+LX9CoProCombined_20150328_1656_dmb.mcs
+
+A binary of the latest Xilinx firmware can be found here:
+http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=8852&start=720#p108505
+
+
+## DIP Switch Settings
+
+The above multi-boot firmware selects the CoPro design to boot as follows:
+
+`1 2 3 4`
+`-------`
+`0 0 0 0 - 4MHz 65C102 (512KB external RAM using Jason's paging extensions)`
+`0 0 0 1 - 8MHz Z80 ( 64KB external RAM)`
+`0 0 1 0 - 4MHz 6809 ( 64KB external RAM)`
+`0 0 1 1 - 16Mhz 80x86 (512KB external RAM)`
+`0 1 0 0 - BIST 0 1 0 1 - unused`
+`0 1 1 0 - unused`
+`0 1 1 1 - unused`
+`1 0 0 0 - 32MHz 65C102 (64KB internal RAM, boot message shows speed)`
+`1 0 0 1 - 16MHz 65C102 (64KB internal RAM, boot message shows speed)`
+`1 0 1 0 - 8MHz 65C102 (64KB internal RAM, boot message shows speed)`
+`1 0 1 1 - 4MHz 65C102 (64KB internal RAM, boot message shows speed)`
+`1 1 0 0 - 112 MHz Z80 (64KB internal RAM, now using NextZ80 core)`
+`1 1 0 1 - 56 MHz Z80 (64KB internal RAM, now using NextZ80 core)`
+`1 1 1 0 - 32 MHz Z80 (64KB internal RAM, now using NextZ80 core)`
+`1 1 1 1 - 16 MHz Z80 (64KB internal RAM, now using NextZ80 core)`
+
+Note about the above table:
+- DIP switch (1) is furthest away from the tube connector
+- DIP switch (4) is nearest the tube connector
+- A "0" is generate when the DIP switch is ON (the corresponding input is connected by the switch to 0V)
+- A "1" is generate when the DIP switch is OFF (the corresponding input pulled up to 3V3 through a resistor) 
+
+There has been lots of confusion on the forum as to whether "0" is towards or away from the Xilinx. I think it's possible the DIP switch has not been mounted consistently. At least on my board, one side of the DIP switch is labelled "on"; that side corresponds to "0" in the above table.
