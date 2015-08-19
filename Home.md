@@ -22,11 +22,18 @@ The intention is to merge the synctube branch back to master once sufficient fee
 http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
 ## Latest Xilinx firmware
-
 The latest Xilinx firmware (built from the synctube branch) is:
-LX9CoProCombined_20150328_1656_dmb.mcs
+LX9CoProCombined_20150819_1109_dmb.zip
 
 A binary build of the latest Xilinx firmware can be found here:
+http://stardot.org.uk/forums/viewtopic.php?f=44&t=8852&p=119297#p119297
+
+## Previous Xilinx firmware
+
+The previous Xilinx firmware (built from the synctube branch) is:
+LX9CoProCombined_20150328_1656_dmb.mcs
+
+A binary build of the previous Xilinx firmware can be found here:
 http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=8852&start=720#p108505
 
 ## DIP Switch Settings
@@ -42,7 +49,7 @@ The above multi-boot firmware selects the CoPro design to boot as follows:
 | 0 1 0 0 | BIST |
 | 0 1 0 1 | unused |
 | 0 1 1 0 | unused |
-| 0 1 1 1 | unused |
+| 0 1 1 1 | 32MHz PDP-11 (62KB internal RAM, client version 0.21) |
 | 1 0 0 0 | 32MHz 65C102 (64KB internal RAM, boot message shows speed) |
 | 1 0 0 1 | 16MHz 65C102 (64KB internal RAM, boot message shows speed) |
 | 1 0 1 0 | 8MHz 65C102 (64KB internal RAM, boot message shows speed) |
