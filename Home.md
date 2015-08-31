@@ -23,41 +23,41 @@ http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
 ## Latest Xilinx firmware
 The latest Xilinx firmware (built from the synctube branch) is:
-LX9CoProCombined_20150819_1109_dmb.zip
+LX9CoProCombined_20150831_1705_dmb.zip
 
 A binary build of the latest Xilinx firmware can be found here:
-http://stardot.org.uk/forums/viewtopic.php?f=44&t=8852&p=119297#p119297
+http://stardot.org.uk/forums/viewtopic.php?f=44&t=8852&p=120133#p120133
 
 ## Previous Xilinx firmware
 
 The previous Xilinx firmware (built from the synctube branch) is:
-LX9CoProCombined_20150328_1656_dmb.mcs
+LX9CoProCombined_20150819_1109_dmb.zip
 
 A binary build of the previous Xilinx firmware can be found here:
-http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=8852&start=720#p108505
+http://stardot.org.uk/forums/viewtopic.php?f=44&t=8852&p=119297#p119297
 
 ## DIP Switch Settings
 
 The above multi-boot firmware selects the CoPro design to boot as follows:
 
-| 1 2 3 4 |     |
-|---------|-----|
-| 0 0 0 0 | 4MHz 65C102 (512KB external RAM using Jason's paging extensions) |
-| 0 0 0 1 | 8MHz Z80 ( 64KB external RAM) |
-| 0 0 1 0 | 4MHz 6809 ( 64KB external RAM) |
-| 0 0 1 1 | 16Mhz 80x86 (512KB external RAM) |
-| 0 1 0 0 | BIST |
-| 0 1 0 1 | unused |
-| 0 1 1 0 | unused |
-| 0 1 1 1 | 32MHz PDP-11 (62KB internal RAM, client version 0.21) |
-| 1 0 0 0 | 32MHz 65C102 (64KB internal RAM, boot message shows speed) |
-| 1 0 0 1 | 16MHz 65C102 (64KB internal RAM, boot message shows speed) |
-| 1 0 1 0 | 8MHz 65C102 (64KB internal RAM, boot message shows speed) |
-| 1 0 1 1 | 4MHz 65C102 (64KB internal RAM, boot message shows speed) |
-| 1 1 0 0 | 112 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
-| 1 1 0 1 | 56 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
-| 1 1 1 0 | 32 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
-| 1 1 1 1 | 16 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
+|  N | 1 2 3 4 |     |
+|----|---------|-----|
+|  0 | 0 0 0 0 | 4MHz 65C102 (512KB external RAM using Jason's paging extensions) |
+|  1 | 0 0 0 1 | 8MHz Z80 ( 64KB external RAM) |
+|  2 | 0 0 1 0 | 4MHz 6809 ( 64KB external RAM) |
+|  3 | 0 0 1 1 | 16Mhz 80x86 (512KB external RAM) |
+|  4 | 0 1 0 0 | BIST |
+|  5 | 0 1 0 1 | unused |
+|  6 | 0 1 1 0 | unused |
+|  7 | 0 1 1 1 | 32MHz PDP-11 (62KB internal RAM, client version 0.21) |
+|  8 | 1 0 0 0 | 32MHz 65C102 (64KB internal RAM, boot message shows speed) |
+|  9 | 1 0 0 1 | 16MHz 65C102 (64KB internal RAM, boot message shows speed) |
+| 10 | 1 0 1 0 | 8MHz 65C102 (64KB internal RAM, boot message shows speed) |
+| 11 | 1 0 1 1 | 4MHz 65C102 (64KB internal RAM, boot message shows speed) |
+| 12 | 1 1 0 0 | 112 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
+| 13 | 1 1 0 1 | 56 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
+| 14 | 1 1 1 0 | 32 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
+| 15 | 1 1 1 1 | 16 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
 
 Note about the above table:
 - DIP switch (1) is furthest away from the tube connector
@@ -66,3 +66,11 @@ Note about the above table:
 - A "1" is generate when the DIP switch is OFF (the corresponding input pulled up to 3V3 through a resistor) 
 
 There has been lots of confusion on the forum as to whether "0" is towards or away from the Xilinx. I think it's possible the DIP switch has not been mounted consistently. At least on my board, one side of the DIP switch is labelled "on"; that side corresponds to "0" in the above table.
+
+## Switching Co Processors in Software
+
+In version "LX9CoProCombined_20150831_1705_dmb", the ability to switch between Co Processors in was added.
+
+To switch, use *FX 151,230,N (see above table) and then press Ctrl-Break.
+
+If the DIP switches are changes on a running system, the Co Processor will be reconfigured on the next Break.
