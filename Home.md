@@ -42,7 +42,7 @@ The above multi-boot firmware selects the CoPro design to boot as follows:
 
 |  N | 1 2 3 4 |     |
 |----|---------|-----|
-|  0 | 0 0 0 0 | 4MHz 65C102 (512KB external RAM using Jason's paging extensions) |
+|  0 | 0 0 0 0 | 4MHz 65C102 (512KB external RAM with paging extensions) |
 |  1 | 0 0 0 1 | 8MHz Z80 ( 64KB external RAM) |
 |  2 | 0 0 1 0 | 4MHz 6809 ( 64KB external RAM) |
 |  3 | 0 0 1 1 | 16Mhz 80x86 (512KB external RAM) |
