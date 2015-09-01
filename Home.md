@@ -23,10 +23,10 @@ http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
 ## Latest Xilinx firmware
 The latest Xilinx firmware (built from the synctube branch) is:
-LX9CoProCombined_20150831_1705_dmb.zip
+LX9CoProCombined_20150901_1358_dmb.zip 
 
 A binary build of the latest Xilinx firmware can be found here:
-http://stardot.org.uk/forums/viewtopic.php?f=44&t=8852&p=120133#p120133
+http://stardot.org.uk/forums/viewtopic.php?f=44&t=8852&p=120181#p120181
 
 ## Previous Xilinx firmware
 
@@ -47,8 +47,8 @@ The above multi-boot firmware selects the CoPro design to boot as follows:
 |  2 | 0 0 1 0 | 4MHz 6809 ( 64KB external RAM) |
 |  3 | 0 0 1 1 | 16Mhz 80x86 (512KB external RAM) |
 |  4 | 0 1 0 0 | BIST |
-|  5 | 0 1 0 1 | unused |
-|  6 | 0 1 1 0 | unused |
+|  5 | 0 1 0 1 | Co Pro disabled |
+|  6 | 0 1 1 0 | Co Pro disabled |
 |  7 | 0 1 1 1 | 32MHz PDP-11 (62KB internal RAM, client version 0.21) |
 |  8 | 1 0 0 0 | 32MHz 65C102 (64KB internal RAM, boot message shows speed) |
 |  9 | 1 0 0 1 | 16MHz 65C102 (64KB internal RAM, boot message shows speed) |
@@ -69,7 +69,7 @@ There has been lots of confusion on the forum as to whether "0" is towards or aw
 
 ## Switching Co Processors in Software
 
-In version "LX9CoProCombined_20150831_1705_dmb", the ability to switch between Co Processors in was added.
+In version "LX9CoProCombined_20150901_1358_dmb", the ability to switch between Co Processors in was added, and disable the Co Processor was added.
 
 To switch, use *FX 151,230,N (see above table) and then press Ctrl-Break.
 
