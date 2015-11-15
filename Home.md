@@ -10,31 +10,23 @@ For Jason's LX9 Hardware, see:
 
 http://stardot.org.uk/forums/viewtopic.php?t=8932&f=8
 
-## Branches
-* master - this branch uses the Ed/Rich's original Tube code (with a few fixes). This relies on a SR-latch to implement the FIFO flag logic that spans the two clock domains. Some FPGAs (e.g. Spartan 6) do not have a native implementation of an SR-latch.
-* **synctube - this branch uses replaces the FIFO flag logic with a more FPGA friendly synchronous design that only uses D-type registers.**
-* tubeclken - this branch is parking some experimental code that is now obsolete.
-
-**If building any of the Co Pro design, you should use the synctube branch.**
-
-The intention is to merge the synctube branch back to master once sufficient feedback has been received from users, see:
+User Survey:
 
 http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
+## Branches
+* ** master - this is now the current branch again as of 15/11/2015**.
+* synctube - this branch started 14/02/2015 and was merged back to master 15/11/2015 and is now obsolete. It was where we did the work to move from Ed/Rich's original Tube code (with a few fixes) to the new fully synchronous Tube design. The issue with the old code was that it relied on SR-latches to implement the FIFO flag logic that spaned the two clock domains. Some FPGAs (e.g. Spartan 6) do not have a native implementation of an SR-latch. The synctube work replaces the FIFO flag logic with a more FPGA friendly synchronous design that only uses D-type registers.
+* tubeclken - this branch is parking some experimental code that is now obsolete.
+
+**If building any of the Co Pro designs, you should use the master branch.**
+
 ## Latest Xilinx firmware
-The latest Xilinx firmware (built from the synctube branch) is:
-LX9CoProCombined_20150901_1358_dmb.zip 
+The latest Xilinx firmware (built from the master branch) is:
+LX9CoProCombined_20151115_1858_dmb.zip
 
 A binary build of the latest Xilinx firmware can be found here:
-http://stardot.org.uk/forums/viewtopic.php?f=44&t=8852&p=120181#p120181
-
-## Previous Xilinx firmware
-
-The previous Xilinx firmware (built from the synctube branch) is:
-LX9CoProCombined_20150819_1109_dmb.zip
-
-A binary build of the previous Xilinx firmware can be found here:
-http://stardot.org.uk/forums/viewtopic.php?f=44&t=8852&p=119297#p119297
+http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=8852&start=960#p124950
 
 ## DIP Switch Settings
 
@@ -43,21 +35,21 @@ The above multi-boot firmware selects the CoPro design to boot as follows:
 |  N | 1 2 3 4 |     |
 |----|---------|-----|
 |  0 | 0 0 0 0 | 4MHz 65C102 (512KB external RAM with paging extensions) |
-|  1 | 0 0 0 1 | 8MHz Z80 ( 64KB external RAM) |
-|  2 | 0 0 1 0 | 4MHz 6809 ( 64KB external RAM) |
-|  3 | 0 0 1 1 | 16Mhz 80x86 (512KB external RAM) |
+|  1 | 0 0 0 1 | 8MHz Z80 ( 64KB external RAM, client version 1.21) |
+|  2 | 0 0 1 0 | 4MHz 6809 ( 64KB external RAM, client version 0.50) |
+|  3 | 0 0 1 1 | 16Mhz 80x86 (512KB external RAM, client version 1.01) |
 |  4 | 0 1 0 0 | BIST |
-|  5 | 0 1 0 1 | Co Pro disabled |
-|  6 | 0 1 1 0 | Co Pro disabled |
-|  7 | 0 1 1 1 | 32MHz PDP-11 (62KB internal RAM, client version 0.21) |
+|  5 | 0 1 0 1 | 8MHz 68000 Co Pro (512KB external RAM) |
+|  6 | 0 1 1 0 | Null Co Pro |
+|  7 | 0 1 1 1 | 32MHz PDP-11 (62KB internal RAM, client version 0.50) |
 |  8 | 1 0 0 0 | 32MHz 65C102 (64KB internal RAM, boot message shows speed) |
 |  9 | 1 0 0 1 | 16MHz 65C102 (64KB internal RAM, boot message shows speed) |
 | 10 | 1 0 1 0 | 8MHz 65C102 (64KB internal RAM, boot message shows speed) |
 | 11 | 1 0 1 1 | 4MHz 65C102 (64KB internal RAM, boot message shows speed) |
-| 12 | 1 1 0 0 | 112 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
-| 13 | 1 1 0 1 | 56 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
-| 14 | 1 1 1 0 | 32 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
-| 15 | 1 1 1 1 | 16 MHz Z80 (64KB internal RAM, now using NextZ80 core) |
+| 12 | 1 1 0 0 | 112 MHz Z80 (64KB internal RAM, using NextZ80 core) |
+| 13 | 1 1 0 1 | 56 MHz Z80 (64KB internal RAM, using NextZ80 core) |
+| 14 | 1 1 1 0 | 32 MHz Z80 (64KB internal RAM, using NextZ80 core) |
+| 15 | 1 1 1 1 | 16 MHz Z80 (64KB internal RAM, using NextZ80 core) |
 
 Note about the above table:
 - DIP switch (1) is furthest away from the tube connector
@@ -69,7 +61,7 @@ There has been lots of confusion on the forum as to whether "0" is towards or aw
 
 ## Switching Co Processors in Software
 
-In version "LX9CoProCombined_20150901_1358_dmb", the ability to switch between Co Processors in was added, and disable the Co Processor was added.
+In version "LX9CoProCombined_20150901_1358_dmb", the ability to switch between Co Processors in was added, and disable the Co Processor was added, using *FX 151,246,N
 
 To switch, use *FX 151,230,N (see above table) and then press Ctrl-Break.
 
