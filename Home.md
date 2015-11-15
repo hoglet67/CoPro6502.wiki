@@ -61,7 +61,7 @@ There has been lots of confusion on the forum as to whether "0" is towards or aw
 
 ## Switching Co Processors in Software
 
-In version "LX9CoProCombined_20150901_1358_dmb", the ability to switch between Co Processors in was added, and disable the Co Processor was added, using *FX 151,246,N
+In version "LX9CoProCombined_20150901_1358_dmb", the ability to switch between Co Processors in was added, and disable the Co Processor was added.
 
 To switch, use *FX 151,230,N (see above table) and then press Ctrl-Break.
 
