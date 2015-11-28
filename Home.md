@@ -6,7 +6,7 @@ For more details on the designs, see:
 
 http://stardot.org.uk/forums/viewtopic.php?t=8852&f=44
 
-For Jason's LX9 Hardware, see:
+For Jason's [LX9 Hardware](https://github.com/hoglet67/CoPro6502/wiki/Matchbox-LX9), see:
 
 http://stardot.org.uk/forums/viewtopic.php?t=8932&f=8
 
