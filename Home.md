@@ -23,10 +23,10 @@ http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
 ## Latest Xilinx firmware
 The latest Xilinx firmware (built from the master branch) is:
-LX9CoProCombined_20151115_1858_dmb.zip
+LX9CoProCombined_20151215_1004_dmb.zip
 
 A binary build of the latest Xilinx firmware can be found here:
-http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=8852&start=960#p124950
+http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=8852&start=990#p127604
 
 ## DIP Switch Settings
 
