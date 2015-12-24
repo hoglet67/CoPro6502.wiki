@@ -23,7 +23,7 @@ http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
 ## Latest Xilinx firmware
 The latest Xilinx firmware (built from the master branch) is:
-LX9CoProCombined_20151215_1004_dmb.zip
+[LX9CoProCombined_20151215_1004_dmb.zip](http://www.stardot.org.uk/forums/download/file.php?id=20312)
 
 A binary build of the latest Xilinx firmware can be found here:
 http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=8852&start=990#p127604
