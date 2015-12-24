@@ -9,6 +9,8 @@ http://stardot.org.uk/forums/viewtopic.php?t=8852&f=44
 For Jason's [LX9 Hardware](https://github.com/hoglet67/CoPro6502/wiki/Matchbox-LX9), see:
 
 http://stardot.org.uk/forums/viewtopic.php?t=8932&f=8
+and
+http://www.xeropage.co.uk/shop/index.php?id_product=13&controller=product
 
 User Survey:
 
@@ -25,7 +27,7 @@ http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 The latest Xilinx firmware (built from the master branch) is:
 [LX9CoProCombined_20151215_1004_dmb.zip](http://www.stardot.org.uk/forums/download/file.php?id=20312)
 
-A binary build of the latest Xilinx firmware can be found here:
+The is the point in the stardot thread where the latest firmware was released:
 http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=8852&start=990#p127604
 
 ## DIP Switch Settings
