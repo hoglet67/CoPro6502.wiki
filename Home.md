@@ -54,7 +54,7 @@ The above multi-boot firmware selects the CoPro design to boot as follows:
 | 12 | 1 1 0 0 |  32MHz ARM2   |  2MB external RAM | Amber23 core |
 | 13 | 1 1 0 1 |  32MHz 32016  |  2MB external RAM |  m32632 core |
 | 14 | 1 1 1 0 |   Null / SPI  |         | Raspberry Pi soft core |
-| 15 | 1 1 1 1 |   BIST        | for manufacturing test purposes | |
+| 15 | 1 1 1 1 |   BIST        |  |  |
 
 Note about the above table:
 - DIP switch (1) is furthest away from the tube connector
