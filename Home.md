@@ -17,7 +17,8 @@ User Survey:
 http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
 ## Branches
-* master - this is now the current branch again as of 15/11/2015**.
+* master - this is now the current branch again as of 28/02/2016**.
+* ns32k - this branch was used for development of the 32016 Co Pro and was merged back to master 28/2/2016
 * synctube - this branch started 14/02/2015 and was merged back to master 15/11/2015 and is now obsolete. It was where we did the work to move from Ed/Rich's original Tube code (with a few fixes) to the new fully synchronous Tube design. The issue with the old code was that it relied on SR-latches to implement the FIFO flag logic that spaned the two clock domains. Some FPGAs (e.g. Spartan 6) do not have a native implementation of an SR-latch. The synctube work replaces the FIFO flag logic with a more FPGA friendly synchronous design that only uses D-type registers.
 * tubeclken - this branch is parking some experimental code that is now obsolete.
 
@@ -25,33 +26,35 @@ http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
 ## Latest Xilinx firmware
 The latest Xilinx firmware (built from the master branch) is:
-[LX9CoProCombined_20151215_1004_dmb.zip](http://www.stardot.org.uk/forums/download/file.php?id=20312)
+[LX9CoProCombined_20160228_1555_dmb.zip](http://stardot.org.uk/forums/download/file.php?id=21261)
 
 The is the point in the stardot thread where the latest firmware was released:
-http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=8852&start=990#p127604
+http://stardot.org.uk/forums/viewtopic.php?f=44&t=8852&p=132621#p132621
 
 ## DIP Switch Settings
+
+These reflect firmware LX9CoProCombined_20160228_1555_dmb
 
 The above multi-boot firmware selects the CoPro design to boot as follows:
 
 |  N | 1 2 3 4 |     |
 |----|---------|-----|
-|  0 | 0 0 0 0 | 4MHz 65C102 (512KB external RAM with paging extensions) |
-|  1 | 0 0 0 1 | 8MHz Z80 ( 64KB external RAM, client version 1.21) |
-|  2 | 0 0 1 0 | 4MHz 6809 ( 64KB external RAM, client version 0.50) |
-|  3 | 0 0 1 1 | 16Mhz 80x86 (512KB external RAM, client version 1.01) |
-|  4 | 0 1 0 0 | BIST |
-|  5 | 0 1 0 1 | 8MHz 68000 Co Pro (512KB external RAM) |
-|  6 | 0 1 1 0 | Null Co Pro |
-|  7 | 0 1 1 1 | 32MHz PDP-11 (62KB internal RAM, client version 0.50) |
-|  8 | 1 0 0 0 | 32MHz 65C102 (64KB internal RAM, boot message shows speed) |
-|  9 | 1 0 0 1 | 16MHz 65C102 (64KB internal RAM, boot message shows speed) |
-| 10 | 1 0 1 0 | 8MHz 65C102 (64KB internal RAM, boot message shows speed) |
-| 11 | 1 0 1 1 | 4MHz 65C102 (64KB internal RAM, boot message shows speed) |
-| 12 | 1 1 0 0 | 112 MHz Z80 (64KB internal RAM, using NextZ80 core) |
-| 13 | 1 1 0 1 | 56 MHz Z80 (64KB internal RAM, using NextZ80 core) |
-| 14 | 1 1 1 0 | 32 MHz Z80 (64KB internal RAM, using NextZ80 core) |
-| 15 | 1 1 1 1 | 16 MHz Z80 (64KB internal RAM, using NextZ80 core) |
+|  0 | 0 0 0 0 |   4MHz 65C102 ( 64KB internal RAM,   AlanD core) |
+|  1 | 0 0 0 1 |   8MHz 65C102 ( 64KB internal RAM,   AlanD core) |
+|  2 | 0 0 1 0 |  16MHz 65C102 ( 64KB internal RAM,   AlanD core) |
+|  3 | 0 0 1 1 |  32MHz 65C102 ( 64KB internal RAM,   AlanD core) |
+|  4 | 0 1 0 0 |   8MHz Z80    ( 64KB external RAM,     T80 core) |
+|  5 | 0 1 0 1 |  32MHz Z80    ( 64KB internal RAM, NextZ80 core) |
+|  6 | 0 1 1 0 |  56MHz Z80    ( 64KB internal RAM, NextZ80 core) |
+|  7 | 0 1 1 1 | 112MHz Z80    ( 64KB internal RAM, NextZ80 core) |
+|  8 | 1 0 0 0 |  16Mhz 80286  (896KB external RAM,     Zet core) |
+|  9 | 1 0 0 1 |   4MHz 6809   ( 64KB external RAM,   SYS09 core) |
+| 10 | 1 0 1 0 |  16MHz 68000  (  1MB external RAM,    TG68 core) |
+| 11 | 1 0 1 1 |  32MHz PDP11  ( 64KB internal RAM, PDP2011 core) |
+| 12 | 1 1 0 0 |  32MHz ARM2   (  2MB external RAM, Amber23 core) |
+| 13 | 1 1 0 1 |  32MHz 32016  (  2MB external RAM,  m32632 core) |
+| 14 | 1 1 1 0 |   Null / SPI  (          Raspberry Pi soft core) |
+| 15 | 1 1 1 1 |   BIST        ( for manufacturing test purposes) |
 
 Note about the above table:
 - DIP switch (1) is furthest away from the tube connector
