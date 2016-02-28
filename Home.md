@@ -37,8 +37,8 @@ These reflect firmware LX9CoProCombined_20160228_1555_dmb
 
 The above multi-boot firmware selects the CoPro design to boot as follows:
 
-|  N | 1 2 3 4 |Design  | RAM  | Core |
-|----|---------|--|---|---|
+|  N | 1 2 3 4 | Design  | RAM  | Core |
+|----|---------|---------|------|------|
 |  0 | 0 0 0 0 |   4MHz 65C102 | 64KB internal RAM |   AlanD core |
 |  1 | 0 0 0 1 |   8MHz 65C102 | 64KB internal RAM |   AlanD core |
 |  2 | 0 0 1 0 |  16MHz 65C102 | 64KB internal RAM |   AlanD core |
@@ -54,7 +54,7 @@ The above multi-boot firmware selects the CoPro design to boot as follows:
 | 12 | 1 1 0 0 |  32MHz ARM2   |  2MB external RAM | Amber23 core |
 | 13 | 1 1 0 1 |  32MHz 32016  |  2MB external RAM |  m32632 core |
 | 14 | 1 1 1 0 |   Null / SPI  |         | Raspberry Pi soft core |
-| 15 | 1 1 1 1 |   BIST        | for manufacturing test purposes |
+| 15 | 1 1 1 1 |   BIST        | for manufacturing test purposes | |
 
 Note about the above table:
 - DIP switch (1) is furthest away from the tube connector
