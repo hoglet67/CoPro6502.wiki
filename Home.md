@@ -37,24 +37,24 @@ These reflect firmware LX9CoProCombined_20160228_1555_dmb
 
 The above multi-boot firmware selects the CoPro design to boot as follows:
 
-|  N | 1 2 3 4 |     |
-|----|---------|-----|
-|  0 | 0 0 0 0 |   4MHz 65C102 ( 64KB internal RAM,   AlanD core) |
-|  1 | 0 0 0 1 |   8MHz 65C102 ( 64KB internal RAM,   AlanD core) |
-|  2 | 0 0 1 0 |  16MHz 65C102 ( 64KB internal RAM,   AlanD core) |
-|  3 | 0 0 1 1 |  32MHz 65C102 ( 64KB internal RAM,   AlanD core) |
-|  4 | 0 1 0 0 |   8MHz Z80    ( 64KB external RAM,     T80 core) |
-|  5 | 0 1 0 1 |  32MHz Z80    ( 64KB internal RAM, NextZ80 core) |
-|  6 | 0 1 1 0 |  56MHz Z80    ( 64KB internal RAM, NextZ80 core) |
-|  7 | 0 1 1 1 | 112MHz Z80    ( 64KB internal RAM, NextZ80 core) |
-|  8 | 1 0 0 0 |  16Mhz 80286  (896KB external RAM,     Zet core) |
-|  9 | 1 0 0 1 |   4MHz 6809   ( 64KB external RAM,   SYS09 core) |
-| 10 | 1 0 1 0 |  16MHz 68000  (  1MB external RAM,    TG68 core) |
-| 11 | 1 0 1 1 |  32MHz PDP11  ( 64KB internal RAM, PDP2011 core) |
-| 12 | 1 1 0 0 |  32MHz ARM2   (  2MB external RAM, Amber23 core) |
-| 13 | 1 1 0 1 |  32MHz 32016  (  2MB external RAM,  m32632 core) |
-| 14 | 1 1 1 0 |   Null / SPI  (          Raspberry Pi soft core) |
-| 15 | 1 1 1 1 |   BIST        ( for manufacturing test purposes) |
+|  N | 1 2 3 4 |Design  | RAM  | Core |
+|----|---------|--|---|---|
+|  0 | 0 0 0 0 |   4MHz 65C102 | 64KB internal RAM |   AlanD core |
+|  1 | 0 0 0 1 |   8MHz 65C102 | 64KB internal RAM |   AlanD core |
+|  2 | 0 0 1 0 |  16MHz 65C102 | 64KB internal RAM |   AlanD core |
+|  3 | 0 0 1 1 |  32MHz 65C102 | 64KB internal RAM |   AlanD core |
+|  4 | 0 1 0 0 |   8MHz Z80    | 64KB external RAM |     T80 core |
+|  5 | 0 1 0 1 |  32MHz Z80    | 64KB internal RAM | NextZ80 core |
+|  6 | 0 1 1 0 |  56MHz Z80    | 64KB internal RAM | NextZ80 core |
+|  7 | 0 1 1 1 | 112MHz Z80    | 64KB internal RAM | NextZ80 core |
+|  8 | 1 0 0 0 |  16Mhz 80286  | 896KB external RAM |     Zet core |
+|  9 | 1 0 0 1 |   4MHz 6809   | 64KB external RAM |   SYS09 core |
+| 10 | 1 0 1 0 |  16MHz 68000  |  1MB external RAM |    TG68 core |
+| 11 | 1 0 1 1 |  32MHz PDP11  | 64KB internal RAM | PDP2011 core |
+| 12 | 1 1 0 0 |  32MHz ARM2   |  2MB external RAM | Amber23 core |
+| 13 | 1 1 0 1 |  32MHz 32016  |  2MB external RAM |  m32632 core |
+| 14 | 1 1 1 0 |   Null / SPI  |         | Raspberry Pi soft core |
+| 15 | 1 1 1 1 |   BIST        | for manufacturing test purposes |
 
 Note about the above table:
 - DIP switch (1) is furthest away from the tube connector
