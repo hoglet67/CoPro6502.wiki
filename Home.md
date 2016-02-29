@@ -12,7 +12,11 @@ http://stardot.org.uk/forums/viewtopic.php?t=8932&f=8
 and
 http://www.xeropage.co.uk/shop/index.php?id_product=13&controller=product
 
-User Survey:
+The Signposts Thread has a some well organized information (thanks Paul!):
+
+http://stardot.org.uk/forums/viewtopic.php?f=3&t=9994
+
+The User Survey Thread has some user feed back on the first batch of board:
 
 http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
