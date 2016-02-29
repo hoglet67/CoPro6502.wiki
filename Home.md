@@ -23,7 +23,7 @@ http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 ## Branches
 * master - this is now the current branch again as of 28/02/2016**.
 * ns32k - this branch was used for development of the 32016 Co Pro and was merged back to master 28/02/2016
-* synctube - this branch started 14/02/2015 and was merged back to master 15/11/2015 and is now obsolete. It was where we did the work to move from Ed/Rich's original Tube code (with a few fixes) to the new fully synchronous Tube design. The issue with the old code was that it relied on SR-latches to implement the FIFO flag logic that spaned the two clock domains. Some FPGAs (e.g. Spartan 6) do not have a native implementation of an SR-latch. The synctube work replaces the FIFO flag logic with a more FPGA friendly synchronous design that only uses D-type registers.
+* synctube - this branch started 14/02/2015 and was merged back to master 15/11/2015 and is now obsolete. It was where we did the work to move from Ed/Rich's original Tube code (with a few fixes) to the new fully synchronous Tube design. The issue with the old code was that it relied on SR-latches to implement the FIFO flag logic that spanned the two clock domains. Some FPGAs (e.g. Spartan 6) do not have a native implementation of an SR-latch. The synctube work replaces the FIFO flag logic with a more FPGA friendly synchronous design that only uses D-type registers.
 * tubeclken - this branch is parking some experimental code that is now obsolete.
 
 **If building any of the Co Pro designs, you should use the master branch.
