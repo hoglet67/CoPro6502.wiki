@@ -40,11 +40,11 @@ http://stardot.org.uk/forums/viewtopic.php?f=44&t=8852&p=132621#p132621
 These reflect firmware LX9CoProCombined_20160228_1555_dmb
 
 The settings for older versions of the firmware can be found here:
-* [LX9CoProCombined_20151215_1004_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/fd9afb90f7cbeec68d2e8e0c84d4cc3d49ce81fe)
-* [LX9CoProCombined_20151115_1858_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/005cc8c5ded97ce73d52c0a8fecf63c537a3fb8a)
-* [LX9CoProCombined_20150901_1358_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/66ba75c4dbf6ed7f2fb252af6f30d77e81d75c30)
-* [LX9CoProCombined_20150819_1109_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/0b4e1375d818d5f66adfc99ca7b941e1cba43a7e)
-* [LX9CoProCombined_20150328_1656_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/44c8a16e0d07f88fe17a633814b224239afa2df7)
+* [LX9CoProCombined_20151215_1004_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/fd9afb90f7cbeec68d2e8e0c84d4cc3d49ce81fe#dip-switch-settings)
+* [LX9CoProCombined_20151115_1858_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/005cc8c5ded97ce73d52c0a8fecf63c537a3fb8a#dip-switch-settings)
+* [LX9CoProCombined_20150901_1358_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/66ba75c4dbf6ed7f2fb252af6f30d77e81d75c30#dip-switch-settings)
+* [LX9CoProCombined_20150819_1109_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/0b4e1375d818d5f66adfc99ca7b941e1cba43a7e#dip-switch-settings)
+* [LX9CoProCombined_20150328_1656_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/44c8a16e0d07f88fe17a633814b224239afa2df7#dip-switch-settings)
 
 
 
