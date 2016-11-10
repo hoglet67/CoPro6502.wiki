@@ -55,10 +55,10 @@ The above multi-boot firmware selects the CoPro design to boot as follows:
 
 |  N | 1 2 3 4 | Design  | RAM  | Core |
 |----|---------|---------|------|------|
-|  0 | 0 0 0 0 |   4MHz 65C102 | 64KB internal RAM + 1MB external RAM |   65C02 port of Arlet's core |
-|  1 | 0 0 0 1 |   8MHz 65C102 | 64KB internal RAM + 1MB external RAM |   65C02 port of Arlet's core |
-|  2 | 0 0 1 0 |  16MHz 65C102 | 64KB internal RAM + 1MB external RAM |   65C02 port of Arlet's core |
-|  3 | 0 0 1 1 |  64MHz 65C102 | 64KB internal RAM + 1MB external RAM |   65C02 port of Arlet's core |
+|  0 | 0 0 0 0 |   4MHz 65C102 | 64KB internal + 1MB external RAM |   65C02 port of Arlet's core |
+|  1 | 0 0 0 1 |   8MHz 65C102 | 64KB internal + 1MB external RAM |   65C02 port of Arlet's core |
+|  2 | 0 0 1 0 |  16MHz 65C102 | 64KB internal + 1MB external RAM |   65C02 port of Arlet's core |
+|  3 | 0 0 1 1 |  64MHz 65C102 | 64KB internal + 1MB external RAM |   65C02 port of Arlet's core |
 |  4 | 0 1 0 0 |   8MHz Z80    | 64KB external RAM |     T80 core |
 |  5 | 0 1 0 1 |  32MHz Z80    | 64KB internal RAM | NextZ80 core |
 |  6 | 0 1 1 0 |  56MHz Z80    | 64KB internal RAM | NextZ80 core |
@@ -87,3 +87,11 @@ In version "LX9CoProCombined_20150901_1358_dmb", the ability to switch between C
 To switch, use *FX 151,230,N (see above table) and then press Ctrl-Break.
 
 If the DIP switches are changes on a running system, the Co Processor will be reconfigured on the next Break.
+
+## Banked RAM in the 6502 models
+There is 1MByte of external RAM available, if the Matchbox board is fully populated. That's half the physical memory, for technical reasons. The 6502 memory map is spilt into 8K pages via a set of paging eight registers at &FEE0-&FEE7:
+* the register at &FEE0 controls the mapping of 0x0000-0x1FFF
+* the register at &FEE1 controls the mapping of 0x2000-0x3FFF, etc
+* page values of 0x00-0x07 are directed to fast internal block RAM (and this is the default).
+* page values of 0x80-0xFF are directed to slower external static RAM.
+Note that the I/O space in 6502 page &FE is always present. All other RAM space is paged, including page &FF with the vectors, page zero and the stack page, and including the OS in the top 4k. Page these out only with suitable preparation.
