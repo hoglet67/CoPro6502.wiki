@@ -89,7 +89,7 @@ To switch, use *FX 151,230,N (see above table) and then press Ctrl-Break.
 If the DIP switches are changes on a running system, the Co Processor will be reconfigured on the next Break.
 
 ## Banked RAM in the 6502 models
-There is 1MByte of external RAM available, if the Matchbox board is fully populated. That's half the physical memory, for technical reasons. The 6502 memory map is spilt into 8K pages using a set of eight paging registers at &FEE0-&FEE7:
+There is 1MByte of external RAM available, if the Matchbox board is fully populated. That's half the physical memory, for technical reasons. The 6502 memory map is spilt into 8K pages using a set of eight (write-only) paging registers at &FEE0-&FEE7:
 * the register at &FEE0 controls the mapping of 0x0000-0x1FFF
 * the register at &FEE1 controls the mapping of 0x2000-0x3FFF, etc
 * page values of 0x00-0x07 are directed to fast internal block RAM (and this is the default).
