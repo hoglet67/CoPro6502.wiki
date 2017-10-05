@@ -32,16 +32,18 @@ http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
 The latest Xilinx firmware (built from the master branch) is:
 
-[LX9CoProCombined_20161110_1455_dmb.zip](http://stardot.org.uk/forums/download/file.php?id=25867)
+https://github.com/hoglet67/CoPro6502/releases/tag/20171003_0811
 
 The is the point in the stardot thread where the latest firmware was released:
-http://stardot.org.uk/forums/viewtopic.php?f=44&t=8852&p=153697#p153697
+
+http://www.stardot.org.uk/forums/viewtopic.php?p=181957#p181957
 
 ## DIP Switch Settings
 
-These reflect firmware LX9CoProCombined_20161110_1455_dmb
+These reflect firmware LX9CoProCombined_20171003_0811_dmb
 
 The settings for older versions of the firmware can be found here:
+* [LX9CoProCombined_20161110_1455_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/bed55ca133468a0fc122d79eb11cad85dde4e563)
 * [LX9CoProCombined_20160228_1555_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/f05fd8c7a4bdad4ef1292ed8167b9b08af3b03db#dip-switch-settings)
 * [LX9CoProCombined_20151215_1004_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/fd9afb90f7cbeec68d2e8e0c84d4cc3d49ce81fe#dip-switch-settings)
 * [LX9CoProCombined_20151115_1858_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/005cc8c5ded97ce73d52c0a8fecf63c537a3fb8a#dip-switch-settings)
@@ -55,15 +57,15 @@ The above multi-boot firmware selects the CoPro design to boot as follows:
 
 |  N | 1 2 3 4 | Design  | RAM  | Core |
 |----|---------|---------|------|------|
-|  0 | 0 0 0 0 |   4MHz 65C102 | 64KB internal + 1MB external RAM |   65C02 port of Arlet's core |
-|  1 | 0 0 0 1 |   8MHz 65C102 | 64KB internal + 1MB external RAM |   65C02 port of Arlet's core |
+|  0 | 0 0 0 0 |   3MHz 65C102 | 64KB internal + 1MB external RAM |   65C02 port of Arlet's core |
+|  1 | 0 0 0 1 |   4MHz 65C102 | 64KB internal + 1MB external RAM |   65C02 port of Arlet's core |
 |  2 | 0 0 1 0 |  16MHz 65C102 | 64KB internal + 1MB external RAM |   65C02 port of Arlet's core |
 |  3 | 0 0 1 1 |  64MHz 65C102 | 64KB internal + 1MB external RAM |   65C02 port of Arlet's core |
 |  4 | 0 1 0 0 |   8MHz Z80    | 64KB external RAM |     T80 core |
 |  5 | 0 1 0 1 |  32MHz Z80    | 64KB internal RAM | NextZ80 core |
 |  6 | 0 1 1 0 |  56MHz Z80    | 64KB internal RAM | NextZ80 core |
 |  7 | 0 1 1 1 | 112MHz Z80    | 64KB internal RAM | NextZ80 core |
-|  8 | 1 0 0 0 |  16Mhz 80286  | 896KB external RAM |     Zet core |
+|  8 | 1 0 0 0 |  12Mhz 80286  | 896KB external RAM |     Zet core |
 |  9 | 1 0 0 1 |   4MHz 6809   | 64KB external RAM |   SYS09 core |
 | 10 | 1 0 1 0 |  16MHz 68000  |  1MB external RAM |    TG68 core |
 | 11 | 1 0 1 1 |  32MHz PDP11  | 64KB internal RAM | PDP2011 core |
