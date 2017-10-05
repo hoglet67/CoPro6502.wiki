@@ -24,10 +24,10 @@ http://www.xeropage.co.uk/shop/index.php?id_product=13&controller=product
 
 There have been 4 batches of boards:
 * Prototype - November 2014 (2 units?)
-* Batch 1 - December 2014 (40 units?) (Red boards)
-* Batch 2 - December 2015 (50 units?) (Green boards)
-* Batch 3 - September 2016 (20 units?) (Green boards)
-* Batch 4 - December 2016 (20 units?) (Green boards)
+* Batch 1 - December 2014 (40 units?) (Red boards, firmware build from commit 7f98d5ad)
+* Batch 2 - December 2015 (50 units?) (Green boards, 20151215_1004 firmware)
+* Batch 3 - September 2016 (20 units?) (Green boards, 20151215_1004 firmware)
+* Batch 4 - December 2016 (20 units?) (Green boards, 20151215_1004 firmware)
 
 ## Branches
 * master - this is now the current branch again as of 28/02/2016**.
