@@ -16,7 +16,7 @@ The Signposts Thread has a some well organized information (thanks Paul!):
 
 http://stardot.org.uk/forums/viewtopic.php?f=3&t=9994
 
-The User Survey Thread has some user feed back on the first batch of board:
+The User Survey Thread has some user feed back on the first batch of boards:
 
 http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=9898
 
