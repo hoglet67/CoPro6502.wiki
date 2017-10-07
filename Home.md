@@ -49,7 +49,7 @@ http://www.stardot.org.uk/forums/viewtopic.php?p=182115#p182115
 
 ## DIP Switch Settings
 
-These reflect firmware LX9CoProCombined_20171003_0811_dmb
+These reflect firmware LX9CoProCombined_20171007_0719_dmb
 
 The settings for older versions of the firmware can be found here:
 * [LX9CoProCombined_20161110_1455_dmb](https://github.com/hoglet67/CoPro6502/wiki/Home/bed55ca133468a0fc122d79eb11cad85dde4e563)
