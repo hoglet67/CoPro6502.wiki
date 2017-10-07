@@ -41,11 +41,11 @@ There have been 4 batches of boards:
 
 The latest Xilinx firmware (built from the master branch) is:
 
-https://github.com/hoglet67/CoPro6502/releases/tag/20171003_0811
+https://github.com/hoglet67/CoPro6502/releases/tag/20171007_0719
 
 The is the point in the stardot thread where the latest firmware was released:
 
-http://www.stardot.org.uk/forums/viewtopic.php?p=181957#p181957
+http://www.stardot.org.uk/forums/viewtopic.php?p=182115#p182115
 
 ## DIP Switch Settings
 
