@@ -1,0 +1,1 @@
+The HDL plus other assets is held on a Flash chip on the board.
