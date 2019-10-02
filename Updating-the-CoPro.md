@@ -16,3 +16,34 @@ The board has to be powered say by also plugging it in to your BBC B or Master.
 
 Please double check the connections, are correct, especially the 0V and 3V3.
 
+In iMPACT, programming the FLASH involves:
+
+- Double click on "Boundary Scan"
+
+- Right click the select "Initialize Scan Chain"
+
+- Click OK on the "Device Programming Properties" dialog
+
+- Double click on the little box above the Green Xilinx Chip that is labelled SPI/BPI
+
+- Select the .mcs file you want to program
+
+- You should then get a "Select Attached SPI/BPI Dialog", make sure the following are selected, then click OK
+-- SPI PROM
+-- S25FL032P
+-- Data Width: 1
+
+- Single click on the SPI/BPI box - it should turn green, and on the left you should now see the following options:
+-- Program
+-- Verify
+-- Erase
+-- Blank Check
+-- Readback
+-- Get Device Checksum
+-- Read Device Status
+
+- Double clock on Program
+
+- Click OK in the "Programming Properties" dialog (the defaults are fine)
+
+- You should now see a progress dialog, and depending on the size of the .mcs file, between 1 min and 10 mins later, it should say "Programming Successful"
