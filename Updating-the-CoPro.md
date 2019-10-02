@@ -1,6 +1,6 @@
-The HDL plus other assets is held on a Flash chip on the board.
+The HDL plus other assets are held on a Flash chip on the board.
 
-This can be updated by adding a 6 pin right-angle JTAG header on your Co Pro and updated using a Xilinx Programmer.
+This can be updated by adding a 6 pin right-angle JTAG header on your Co Pro and programmed using a Xilinx Programmer.
 
 With the Xilinx Programmer was a cable that allows the connections to be made individually, use this cable.
 
