@@ -16,7 +16,7 @@ The board has to be powered say by also plugging it in to your BBC B or Master.
 
 Please double check the connections, are correct, especially the 0V and 3V3.
 
-![]((https://user-images.githubusercontent.com/3258482/66055735-e6347f80-e52d-11e9-8136-76ffc6a82914.jpg)
+![](https://user-images.githubusercontent.com/3258482/66055735-e6347f80-e52d-11e9-8136-76ffc6a82914.jpg)
 
 ![](https://user-images.githubusercontent.com/3258482/66055733-e6347f80-e52d-11e9-954b-ec0873bb901a.jpg)
 
