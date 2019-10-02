@@ -16,6 +16,8 @@ The board has to be powered say by also plugging it in to your BBC B or Master.
 
 Please double check the connections, are correct, especially the 0V and 3V3.
 
+![](![IMG_20191002_150303_1](https://user-images.githubusercontent.com/3258482/66055733-e6347f80-e52d-11e9-954b-ec0873bb901a.jpg))
+
 In iMPACT, programming the FLASH involves:
 
 - Double click on "Boundary Scan"
